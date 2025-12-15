@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  color: black;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  align-items: center;
+  height: 70px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: white;
+  z-index: 999;
+}
+
+nav ul {
+  display: flex;
+  gap: 25px;
+}
+
+.burger {
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.bline {
+  width: 40px;
+  height: 4px;
+  border-radius: 10px;
+  background-color: black;
+}
+
+#chek {
+  display: none;
+}
+
+#chek:checked + label .burger .bline:nth-child(2) {
+  display: none;
+}
+
+#chek:checked + label .burger .bline:nth-child(1) {
+  transform: rotate(45deg) translate(5px);
+}
+#chek:checked + label .burger .bline:nth-child(3) {
+  transform: rotate(-45deg) translate(5px);
+}
+
+#chek:checked ~ nav {
+  display: flex;
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  background-color: white;
+  top: 70px;
+  left: 0;
+}
+#chek:checked ~ nav ul {
+  flex-direction: column;
+  align-items: center;
+  /* justify-content: center; */
+  padding-top: 50px;
+  background-color: rgb(0, 87, 128);
+  width: 100%;
+}
+
+main {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-image: url(https://t3.ftcdn.net/jpg/02/67/43/44/360_F_267434405_rVfKoBDQpb6smmbNtDRWvzAYCYpsX47E.jpg);
+}
+main h1 {
+  display: flex;
+}
+.boxs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  /* padding: 80px;
+  margin-top: 100px; */
+  min-width: 250px;
+}
+.price {
+  font-size: 50px;
+}
+.line {
+  background-color: black;
+  width: 280px;
+  height: 2px;
+  margin-bottom: 150px;
+}
+.line1 {
+  background-color: black;
+  width: 280px;
+  height: 2px;
+  margin-bottom: 67px;
+}
+.line2 {
+  background-color: black;
+  width: 280px;
+  height: 2px;
+}
+button {
+  background-color: black;
+  color: white;
+  padding: 15px 70px;
+}
+
+.boxs > div {
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.459);
+  border: 5px solid black;
+  width: 300px;
+  height: 70vh;
+  /* padding: 20px; */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  min-width: 250px;
+  flex-grow: 1;
+}
+
+@media screen and (max-width: 650px) {
+  nav {
+    display: none;
+  }
+  .burger {
+    display: flex;
+  }
+  header {
+    justify-content: space-between;
+    padding: 0px 30px;
+  }
+  main {
+    padding: 60px;
+    margin-top: 10%;
+    height: 100%;
+  }
+  .boxs {
+  }
+}
+
+.chatbox {
+  width: 150px;
+  height: 40px;
+  background-color: black;
+  color: white;
+  position: fixed;
+  right: 50px;
+  bottom: 0;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+}
+.chatbox i {
+  color: white;
+}
+.chatbox p {
+  color: white;
+}
